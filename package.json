@@ -1,5 +1,5 @@
 {
-  "name": "mcp-create",
+  "name": "@iflow-mcp/mcp-create",
   "version": "1.0.0",
   "main": "build/index.js",
   "type": "module",
